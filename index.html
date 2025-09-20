@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Calculator App</title>
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Include jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <style>
+        /* Rs text styles */
+        #resultRoomRent {
+            color: #ff6f61;   /* Coral Red */
+            font-weight: bold;
+        }
+        #resultAccessories {
+            color: #6a5acd;   /* Slate Blue */
+            font-weight: bold;
+        }
+        #resultEmergency {
+            color: #20b2aa;   /* Light Sea Green */
+            font-weight: bold;
+        }
+        #resultSaving {
+            color: #32cd32;   /* Lime Green */
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Budget Calculator App</h1>
+        <div class="input-section">
+            <label for="amountToManage">Enter Amount to Manage</label>
+            <input type="number" id="amountToManage" value="100000">
+        </div>
+
+        <div class="percentage-section">
+            <h2>How would you like to divide your money?</h2>
+            <div class="percentage-inputs">
+                <div>
+                    <label for="roomRent">Room Rent(%)</label>
+                    <input type="number" id="roomRent" value="10">
+                </div>
+                <div>
+                    <label for="accessories">Accessories(%)</label>
+                    <input type="number" id="accessories" value="40">
+                </div>
+                <div>
+                    <label for="emergency">Emergency(%)</label>
+                    <input type="number" id="emergency" value="20">
+                </div>
+                <div>
+                    <label for="saving">Saving(%)</label>
+                    <input type="number" id="saving" value="30">
+                </div>
+            </div>
+            <button id="evaluateMyMoney">Evaluate My Money</button>
+        </div>
+
+        <div class="results-section">
+            <h2>Evaluation:</h2>
+            <div class="result-items">
+                <div>
+                    <label>Room Rent</label>
+                    <span id="resultRoomRent">Rs.0.00</span>
+                </div>
+                <div>
+                    <label>Accessories</label>
+                    <span id="resultAccessories">Rs.0.00</span>
+                </div>
+                <div>
+                    <label>Emergency</label>
+                    <span id="resultEmergency">Rs.0.00</span>
+                </div>
+                <div>
+                    <label>Saving</label>
+                    <span id="resultSaving">Rs.0.00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Link to your JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
